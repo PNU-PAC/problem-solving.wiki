@@ -1,11 +1,11 @@
 Welcome to the problem-solving wiki!
 
 ```java
-System.out.println("와 위키!");
+System.out.println("Hello Wiki!");
 ```  
 ```python
-print("와 위키!)
+print("Hello Wiki!")
 ```
 ```C++
-println("와 위키!);
+println("Hello Wiki!");
 ```
